@@ -52,6 +52,7 @@ To skip the GPG signing process (for maven central release) add `-Dgpg.skip` to 
 * Update Ant from 1.9.3 to 1.9.14
 * Bugfix: JarBundler on Windows created a classpath with backward slashes which broke the Info.plist file on macOS
   * `\` in classpath are now replaced with `/`
+* Bugfix: the `LSArchitecturePriority` key is now written in the top level dictionary of the Info.plist file instead of the `Java`/`JavaX` dictionary
 * Remove support for Java 1.3
   * if no `jvmversion` attribute is set, the default version is now `1.4+`
   * removed deprecated `growboxintrudes` attribute
