@@ -249,7 +249,7 @@ public class PropertyListWriter {
         List lsArchitecturePriority = bundleProperties.getLSArchitecturePriority();
 
         if (lsArchitecturePriority != null && !lsArchitecturePriority.isEmpty()) {
-            writeLSArchitecturePriority(lsArchitecturePriority, javaDict);
+            writeLSArchitecturePriority(lsArchitecturePriority, dict);
         }
 
         //-----------------------------------------------------------------------
